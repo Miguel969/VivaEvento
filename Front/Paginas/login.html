@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/Front/Assets/Cor.css">
+    <link rel="stylesheet" href="/Front/Assets/login.css">
+    <script src="/Front/Assets/login.js" defer></script>
+</head>
+<body>
+    <main>
+        <form id="login">
+            <h2>Login</h2>
+            <div class="dados">
+                <label for="email">email</label>
+                <input type="email" id="email" name="email" required>
+                <label for="senha">senha</label>
+                <input type="password" id="senha" name="senha" required>
+            </div>
+            <button type="submit">Entrar</button>
+            <hr>
+            <button type="button" onclick="trocarTelas()">Cadastro</button>
+        </form>
+        <form id="Cadastro">
+            <h2>Cadastro</h2>
+            <div class="dados">
+                <label for="nome">nome</label>
+                <input type="text" id="nome" name="nome" required>
+                <label for="emailCadastro">email</label>
+                <input type="email" id="emailCadastro" name="emailCadastro" required>
+                <label for="passwordCadastro">senha</label>
+                <input type="password" id="passwordCadastro" name="passwordCadastro" required>
+            </div>
+            <button type="submit">Cadastro</button>
+            <hr>
+            <button type="button" onclick="trocarTelas()">Login</button>
+        </form>
+    </main>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.codigos{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    text-align: center;
+    padding: 5px;
+}
+.codigos span{
+     padding: 5px;
+    border: 1px solid var(--bg-info);
+}

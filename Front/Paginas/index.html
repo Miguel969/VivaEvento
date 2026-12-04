@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerenciamento de Eventos</title>
+    <link rel="stylesheet" href="/Front/Assets/Cor.css" />
+    <link rel="stylesheet" href="/Front/Assets/index.css" />
+    <script src="/Front/Assets/header.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+      </div>
+      <div class="Linkpag">
+        <a href="">Eventos</a>
+         <a href="">Meus eventos</a>
+      </div>
+      <div class="perfil">
+        Miguel - Admin
+        <button>Sair</button>
+      </div>
+    </header>
+    <main>
+      <!-- Lista de eventos -->
+      <section class="lista-eventos">
+        <article class="card-evento">
+          <h2>Título do evento</h2>
+          <div class="info-evento">
+            <span>Status</span>
+            <span>NLimite</span>
+            <span>NVagasOcupada</span>
+          </div>
+
+          <div class="acoes-evento">
+            <button type="button">Ver</button>
+            <button type="button">Editar</button>
+            <button type="button">Excluir</button>
+          </div>
+        </article>
+
+        <!-- Criar evento -->
+        <div class="criar-evento">
+          <button type="button" popovertarget="modal-criar-evento">
+            Criar evento
+          </button>
+        </div>
+      </section>
+
+      <!-- Modal de criação -->
+      <div id="modal-criar-evento" popover="auto">
+        <form id="CriarEvento">
+          <h2>Novo evento</h2>
+
+          <div class="form-group">
+            <label for="nome-evento">Nome do evento</label>
+            <input type="text" id="nome-evento" required />
+          </div>
+
+          <div class="form-group">
+            <label for="local-evento">Local</label>
+            <input type="text" id="local-evento" required />
+          </div>
+
+          <div class="form-group">
+            <label for="limite-vagas">Limite de vagas</label>
+            <input type="number" id="limite-vagas" min="1" required />
+          </div>
+
+          <div class="form-group-data">
+            <div class="form-group">
+              <label for="data-inicio">Início das inscrições</label>
+              <input type="date" id="data-inicio" required />
+            </div>
+            <div class="form-group">
+              <label for="data-fim">Fim das inscrições</label>
+              <input type="date" id="data-fim" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="data-evento">Data do evento</label>
+            <input type="date" id="data-evento" required />
+          </div>
+          <div class="form-group">
+            <label for="preco">Preço do ingresso</label>
+            <input type="number" id="preco" required />
+          </div>
+           <div class="form-group">
+            <label for="data-evento">Mostrar Antes da data de inicio das inscrições</label>
+            <input type="checkbox" id="data-evento" required />
+          </div>
+
+          <div class="acoes-formulario">
+            <button
+              type="button"
+              popovertarget="modal-criar-evento"
+              popovertargetaction="hide"
+              class="CancelarCriacao"
+            >
+              Cancelar
+            </button>
+
+            <button type="submit" class="CriarEvento">Salvar evento</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

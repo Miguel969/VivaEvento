@@ -1,0 +1,14 @@
+
+#modal-ver{
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    background-color: var(--bg-elevated);
+    border: 1px solid var();
+    border-radius: 5px;
+    padding: 5px;
+}
+#modal-ver input{
+    width: 150px;
+    height: 30px;
+}

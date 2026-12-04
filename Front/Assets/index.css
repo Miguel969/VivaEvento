@@ -1,0 +1,64 @@
+[popover]{
+    border: 1px solid var(--border-secondary);
+  border-radius: 10px;
+  padding: 1.25rem;
+  background: var(--bg-elevated);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+    margin: auto;
+}
+[popover]::backdrop{
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5px;
+}
+#CriarEvento{
+    max-width: 350px;
+    font-size: bolder;
+}
+.acoes-formulario{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+    gap: 15px;
+}
+.form-group-data{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 5px;
+}
+
+.CriarEvento {
+    background-color: var(--color-success);
+}
+.CriarEvento:hover{
+    background-color: var(--bg-success);
+}
+.CancelarCriacao {
+    background-color: var(--color-danger);
+}
+.CancelarCriacao:hover{
+    background-color: var(--bg-danger);
+}
+.card-evento{
+    display: flex;
+    min-width: 200px;
+    max-width: 350px;
+    background-color: var(--bg-elevated);
+    flex-direction: column;
+    border: solid 2px var( --border-primary);
+    border-radius: 5px;
+    box-shadow: var(--shadow-md);
+}
+.acoes-evento{
+    display: flex;
+    gap: 5px;
+    padding: 5px;
+}
+.info-evento{
+    display: grid;
+}
