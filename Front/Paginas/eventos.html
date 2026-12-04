@@ -6,16 +6,17 @@
     <title>Gerenciamento de Eventos</title>
     <link rel="stylesheet" href="/Front/Assets/Cor.css" />
     <link rel="stylesheet" href="/Front/Assets/eventos.css" />
-        <link rel="stylesheet" href="/Front/Assets/index.css" />
+    <link rel="stylesheet" href="/Front/Assets/index.css" />
 
     <script src="/Front/Assets/header.js" defer></script>
+    <script src="/Front/Assets/eventos.js" defer></script>
   </head>
   <body>
     <header>
       <div class="logo"></div>
       <div class="Linkpag">
-        <a href="">Eventos</a>
-        <a href="">Meus eventos</a>
+        <a href="/Front/Paginas/eventos.html">Eventos</a>
+        <a href="/Front/Paginas/meueventos.html">Meus eventos</a>
       </div>
       <div class="perfil">
         Miguel - Admin
@@ -25,22 +26,11 @@
     <main>
       <!-- Lista de eventos -->
       <section class="lista-eventos">
-        <article class="card-evento">
-          <h2>Título do evento</h2>
-          <div class="info-evento">
-            <span>tempo</span>
-            <span>valor</span>
-          </div>
-
-          <div class="acoes-evento">
-            <button type="button">Ver</button>
-          </div>
-        </article>
       </section>
-      <div id="modal-ver" >
+      <div id="modal-ver" popover="auto">
         <h2 id="ver-titulo">Titulo</h2>
         <p id="ver-descricao">descricao</p>
-         <dl id="ver-dados"></dl>
+        <dl id="ver-dados"></dl>
         <form id="comprar" novalidate>
           <div class="form-group">
             <label for="quantidade">Quantidade de ingressos</label>

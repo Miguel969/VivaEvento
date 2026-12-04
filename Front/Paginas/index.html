@@ -7,14 +7,15 @@
     <link rel="stylesheet" href="/Front/Assets/Cor.css" />
     <link rel="stylesheet" href="/Front/Assets/index.css" />
     <script src="/Front/Assets/header.js" defer></script>
+    <script src="/Front/Assets/index.js" defer></script>
   </head>
   <body>
     <header>
       <div class="logo">
       </div>
       <div class="Linkpag">
-        <a href="">Eventos</a>
-         <a href="">Meus eventos</a>
+        <a href="/Front/Paginas/eventos.html">Eventos</a>
+         <a href="/Front/Paginas/meueventos.html">Meus eventos</a>
       </div>
       <div class="perfil">
         Miguel - Admin
@@ -24,21 +25,6 @@
     <main>
       <!-- Lista de eventos -->
       <section class="lista-eventos">
-        <article class="card-evento">
-          <h2>Título do evento</h2>
-          <div class="info-evento">
-            <span>Status</span>
-            <span>NLimite</span>
-            <span>NVagasOcupada</span>
-          </div>
-
-          <div class="acoes-evento">
-            <button type="button">Ver</button>
-            <button type="button">Editar</button>
-            <button type="button">Excluir</button>
-          </div>
-        </article>
-
         <!-- Criar evento -->
         <div class="criar-evento">
           <button type="button" popovertarget="modal-criar-evento">
@@ -58,13 +44,18 @@
           </div>
 
           <div class="form-group">
+            <label for="descricao-evento">Descrição</label>
+            <textarea id="descricao-evento" rows="3" required></textarea>
+          </div>
+
+          <div class="form-group">
             <label for="local-evento">Local</label>
             <input type="text" id="local-evento" required />
           </div>
 
           <div class="form-group">
             <label for="limite-vagas">Limite de vagas</label>
-            <input type="number" id="limite-vagas" min="1" required />
+            <input type="number" id="limite-vagas" min="1" step="1" required />
           </div>
 
           <div class="form-group-data">
@@ -84,11 +75,11 @@
           </div>
           <div class="form-group">
             <label for="preco">Preço do ingresso</label>
-            <input type="number" id="preco" required />
+            <input type="number" id="preco" min="1" step="0.01" required />
           </div>
            <div class="form-group">
-            <label for="data-evento">Mostrar Antes da data de inicio das inscrições</label>
-            <input type="checkbox" id="data-evento" required />
+            <label for="mostrar-antes">Mostrar Antes da data de inicio das inscrições</label>
+            <input type="checkbox" id="mostrar-antes" />
           </div>
 
           <div class="acoes-formulario">

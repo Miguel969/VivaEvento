@@ -1,14 +1,24 @@
 
 #modal-ver{
-    display: flex;
     flex-direction: column;
-    width: 250px;
+    width: 300px;
+    max-width: 90vw;
     background-color: var(--bg-elevated);
-    border: 1px solid var();
+    border: 1px solid var(--border-primary);
     border-radius: 5px;
     padding: 5px;
+}
+#modal-ver:popover-open{
+    display: flex;
 }
 #modal-ver input{
     width: 150px;
     height: 30px;
+}
+#ver-dados dt{
+    color: var(--text-muted);
+    font-size: var(--font-size-sm);
+}
+#ver-dados dd{
+    margin-bottom: 5px;
 }

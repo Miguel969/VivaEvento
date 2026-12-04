@@ -17,6 +17,7 @@
 }
 #CriarEvento{
     max-width: 350px;
+    max-height: 500px;
     font-size: bolder;
 }
 .acoes-formulario{
@@ -61,4 +62,25 @@
 }
 .info-evento{
     display: grid;
+}
+
+.lista-eventos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+}
+.card-evento{
+    width: 100%;
+}
+.card-evento h2,
+.info-evento{
+    padding: 5px;
+}
+.vazio{
+    width: 100%;
+    color: var(--text-muted);
+}
+textarea{
+    resize: vertical;
 }

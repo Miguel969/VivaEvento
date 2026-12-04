@@ -126,6 +126,7 @@ button:hover{
 }
 header{
     display: flex;
+    flex-wrap: wrap;
     background-color: var(--bg-elevated);
     justify-content: space-between;
     align-items: center;
@@ -135,6 +136,7 @@ header{
 
 .Linkpag{
     display: flex;
+    flex-wrap: wrap;
     gap: 15px;
     padding: 5px;
 }
