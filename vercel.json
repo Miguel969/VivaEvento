@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/Front/Paginas/login.html",
+      "permanent": false
+    }
+  ]
+}
